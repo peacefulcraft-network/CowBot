@@ -8,6 +8,7 @@ import net.md_5.bungee.api.chat.BaseComponent;
 import net.md_5.bungee.api.chat.TextComponent;
 import net.md_5.bungee.api.plugin.Plugin;
 import net.peacefulcraft.cowbot.commands.CowBotCommand;
+import net.peacefulcraft.cowbot.commands.DiscordCommand;
 import net.peacefulcraft.cowbot.events.GameChatEvent;
 import net.peacefulcraft.cowbot.events.JoinNetworkEvent;
 import net.peacefulcraft.cowbot.events.LeaveNetworkEvent;
@@ -42,6 +43,7 @@ public class CowBot extends Plugin {
     logger = getLogger();
 
     getProxy().getPluginManager().registerCommand(this, new CowBotCommand());
+    getProxy().getPluginManager().registerCommand(this, new DiscordCommand());
   }
 
   public void onEnable() {
